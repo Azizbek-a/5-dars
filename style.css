@@ -1,0 +1,129 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.megabox{
+    width: 1440px;
+    height: 1024px;
+    background: #FFFFFF;
+    display: flex;
+    text-align: center;
+}
+.bigbox{
+    width: 1160px;
+    height: 833px;
+    border-radius: 40px;
+    background: #343C56;
+    padding: 46px 84px;
+    text-align: center;
+    
+}
+.yozuv{
+    width: 110px;
+    height: 12px;
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 12px;
+    text-align: center;
+    color: #FFFFFF;
+}
+.smallbox{
+    width: 200px;
+    height: 40px;
+    border-radius: 30px;
+    background: #FF0101;
+    text-align: center;
+    display:flex ;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    
+}
+.smallbox1{
+    width: 200px;
+    height: 40px;
+    border-radius: 30px;
+    background: #FF0101;
+    text-align: center;
+    display:flex ;
+    justify-content: center;
+    align-items: center;
+}
+.yozuv1{
+    width: 50px;
+    height: 12px;
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 12px;
+    text-align: center;
+    color: #FFFFFF;
+    display: flex;
+}
+.divv{
+    width: 1000px;
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+}
+.yozuv2{
+    width: 101px;
+    height: 15px;
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    text-align: center;
+    color: #FFFFFF;
+}
+.smallbox3{
+    width: 1000px;
+    height: 150px;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+}
+.smallbox4{
+    width: 264px;
+    height: 118px;
+    border-radius: 40px;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.divv1{
+    width: 1000px;
+    height: 300px;
+    display: flex;
+    justify-content: space-between;
+}
+.smallbox5{
+    width: 400px;
+    height: 200px;
+    border-radius: 50px;
+    background: #EB1616;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.smallbox6{
+    width: 300px;
+    height: 109px;
+    background: #61FF00;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.yozuv3{
+    width: 260px;
+    height: 60px;
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 12px;
+    text-align: center;
+
+}
